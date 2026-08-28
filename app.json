@@ -16,6 +16,9 @@
       "supportsTablet": true
     },
     "android": {
+      "android": {
+        "softwareKeyboardLayoutMode": "resize"
+      },
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
